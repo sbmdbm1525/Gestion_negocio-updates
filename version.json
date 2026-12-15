@@ -1,6 +1,6 @@
 {
-  "version": "0.7.23",
-  "descripcion": "GestorPro v0.7.23 -- Correccion urgente: en pantallas pequenas, la ventana de Cerrar caja se salia por abajo y no se veia el boton para confirmar el cierre; ahora siempre cabe completa. Ademas, Configuracion, Soporte y Capital con el nuevo diseno visual. Actualizar desde cualquier version anterior es seguro: no borra ni sobrescribe la base de datos existente.",
-  "url_descarga": "https://github.com/sbmdbm1525/Gestion_negocio-updates/releases/download/v0.7.23/GestorPro-Setup-0.7.23.exe",
-  "tamano_bytes": 55632184
+  "version": "0.7.24",
+  "descripcion": "GestorPro v0.7.24 -- Nuevo diseno del menu lateral, con iconos y colores mas vivos, en los dos temas. Textos y colores mas faciles de leer en toda la aplicacion. Los mensajes y avisos tienen el estilo de la app y sus botones estan en espanol. Con letra grande o en pantallas pequenas, la pantalla de Ventas y el menu se acomodan solos para que todo quepa. Actualizar desde cualquier version anterior es seguro: no borra ni sobrescribe la base de datos existente.",
+  "url_descarga": "https://github.com/sbmdbm1525/Gestion_negocio-updates/releases/download/v0.7.24/GestorPro-Setup-0.7.24.exe",
+  "tamano_bytes": 55650080
 }
