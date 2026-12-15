@@ -1,6 +1,6 @@
 {
-  "version": "0.7.22",
-  "descripcion": "GestorPro v0.7.22 -- En la Pagina principal, la tarjeta Errores criticos ahora se puede hacer clic cuando hay alguno pendiente y lleva directo al Historial de errores de Soporte, ya filtrado. Nuevos botones Compartir estos errores (archivo de texto con el detalle completo) y Copiar resumen (resumen corto para WhatsApp) en el Historial de errores, disponibles para cualquier usuario. Actualizar desde cualquier version anterior es seguro: no borra ni sobrescribe la base de datos existente.",
-  "url_descarga": "https://github.com/sbmdbm1525/Gestion_negocio-updates/releases/download/v0.7.22/GestorPro-Setup-0.7.22.exe",
-  "tamano_bytes": 55058184
+  "version": "0.7.23",
+  "descripcion": "GestorPro v0.7.23 -- Correccion urgente: en pantallas pequenas, la ventana de Cerrar caja se salia por abajo y no se veia el boton para confirmar el cierre; ahora siempre cabe completa. Ademas, Configuracion, Soporte y Capital con el nuevo diseno visual. Actualizar desde cualquier version anterior es seguro: no borra ni sobrescribe la base de datos existente.",
+  "url_descarga": "https://github.com/sbmdbm1525/Gestion_negocio-updates/releases/download/v0.7.23/GestorPro-Setup-0.7.23.exe",
+  "tamano_bytes": 55632184
 }
